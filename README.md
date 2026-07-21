@@ -1,47 +1,80 @@
-# Rohit Kag
+<h1 align="center">Hi, I'm Rohit Kag 👋</h1>
 
-Founder-builder at Xero Seven. I build AI automation systems, agentic backends, compliance tools, and production web apps for Indian businesses.
+<p align="center">
+  <strong>Founder-Builder @ Xero Seven &nbsp;|&nbsp; AI Full-Stack Developer &nbsp;|&nbsp; Solutions Engineer</strong>
+</p>
 
-## Current Focus
+<p align="center">
+  I build production-grade SaaS products, AI automation systems, and multi-agent architectures for Indian businesses.
+</p>
 
-- Building Xero Seven as an autonomous AI agency operating system
-- Shipping on-premise CA/CS compliance tools where client data stays on the firm's machine
-- Turning AI agents from chat demos into workflow infrastructure: routing, memory, RAG, tools, dashboards, and audit trails
-- Packaging practical products for SMBs: dealer CRMs, health records, emergency services, ecommerce, and finance operations
+<p align="center">
+  <a href="https://rohit-portfolio-brown.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=vercel" /></a>
+  <a href="https://www.kagbatteries.in"><img src="https://img.shields.io/badge/Live%20Product-KAG%20Batteries-blue?style=for-the-badge" /></a>
+  <a href="mailto:kag07rohit@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
+</p>
 
-## Flagship Work
+---
 
-| Project | What it proves | Stack |
-| --- | --- | --- |
-| [Xero Seven](https://github.com/rohitkag07/xero-seven) | AI agency website, live demo, auth, and operations dashboard | React, Vite, TypeScript, InsForge, Zustand |
-| [KAG Batteries Website](https://github.com/rohitkag07/kag-batteries-website) | B2B catalogue, dealer inquiry, SEO, and production deployment | Next.js, TypeScript, TailwindCSS |
-| [Sanoosha Premium](https://github.com/rohitkag07/sanoosha-premium) | Premium ecommerce redesign with admin and payment foundations | Next.js, Supabase, Razorpay |
-| [Portfolio](https://github.com/rohitkag07/rohit-portfolio) | Personal proof layer for projects, skills, and contact | Next.js, TypeScript, Framer Motion |
+## 🚀 What I Build
 
-## Private Systems I Am Building
+- **AI-powered SaaS platforms** — RAG pipelines, LLM integrations, multi-agent orchestration, local-first AI
+- **Full-stack web apps** — Next.js App Router, React, TypeScript, Supabase, Prisma, Express
+- **Business automation tools** — WhatsApp agents, compliance systems, CRM dashboards
+- **Domain-specific AI** — CA/CS compliance, Real Estate sales, Finance OS, Health records
 
-| System | Scope |
-| --- | --- |
-| X7 CS Platform | On-premise desktop compliance app for Indian CA/CS firms: filings, XBRL, resolutions, registers, DSC tracking, local LLM drafting |
-| X7 CA Platform | Local-first AI automation stack for CA firms: Scholar Core RAG, Ollama, ChromaDB, PostgreSQL tenancy, demo shell |
-| Xero Seven Agentverse | Multi-agent backend with Summoner routing, specialist services, Tool Gateway, memory, RAG, and Cloud Run deployment |
-| XFS Sovereign | Founder finance OS for schemes, grants, compliance opportunities, document vault, and CFO-style workflows |
+---
 
-## Technical Range
+## 🛠️ Tech Stack
 
-- Frontend: React, Next.js, TypeScript, Vite, TailwindCSS, Framer Motion
-- Backend: Node.js, Express, FastAPI, Python, REST APIs, service orchestration
-- AI systems: agent routing, RAG, local LLMs, prompt-injection defenses, tool gateways
-- Data: PostgreSQL, SQLite, Supabase/InsForge, ChromaDB, Prisma
-- Deployment: Vercel, Google Cloud Run, Docker, GitHub Actions
-- Product domains: compliance, healthcare, B2B commerce, agency automation, finance operations
+| Layer | Technologies |
+|---|---|
+| **Frontend** | `Next.js` `React` `TypeScript` `TailwindCSS` `Framer Motion` `Recharts` |
+| **Backend** | `Node.js` `Express` `FastAPI` `Python` `Prisma` `Zod` |
+| **Databases** | `PostgreSQL` `Supabase` `SQLite` `ChromaDB` |
+| **AI / Agents** | `Claude API` `OpenAI` `Ollama` `RAG` `LangChain` `LlamaIndex` |
+| **Auth & Infra** | `Supabase Auth` `Clerk` `RLS` `Trigger.dev` `Vercel` |
 
-## Operating Style
+---
 
-I care about systems that can be demoed, deployed, and sold. The goal is not to collect prototypes. The goal is to turn sharp product ideas into working software with clear architecture, strong UX, and a path to revenue.
+## 📌 Featured Projects
 
-## Links
+| Project | Description | Stack | Live |
+|---|---|---|---|
+| [KAG Batteries Dealer CRM](https://github.com/rohitkag07/kag-batteries-dealer-crm) | B2B dealer management system with role-based access, analytics, order tracking | Next.js, Supabase, RLS, Recharts | [Live](https://kag-batteries-dealer-crm.vercel.app) |
+| [KAG Batteries Website](https://github.com/rohitkag07/kag-batteries-website) | SEO-optimised B2B manufacturer website with 17 product pages | Next.js, TypeScript, TailwindCSS | [Live](https://www.kagbatteries.in) |
+| [X7 CA Platform](https://github.com/rohitkag07/x7-ca-platform) | On-premise AI automation platform for CA firms using RAG + local LLMs | FastAPI, React, Ollama, ChromaDB | — |
+| [WhatsAI Assistant](https://github.com/rohitkag07/whatsai-assistant) | WhatsApp-native AI assistant with multi-agent routing | Next.js, WhatsApp Cloud API | — |
+| [XFS Sovereign](https://github.com/rohitkag07/xfs-sovereign) | Agentic personal finance OS for Indian founders | Next.js, Anthropic SDK, SQLite | — |
+| [Xero Seven](https://github.com/rohitkag07/xero-seven) | Multi-agent business OS with orchestration layer | React, TypeScript, AI Agents | — |
 
-- Portfolio: https://rohit-portfolio-brown.vercel.app
-- Xero Seven: https://xero-seven.vercel.app
-- KAG Batteries: https://www.kagbatteries.in
+---
+
+## 🧠 AI & Architecture Capabilities
+
+```
+Multi-Agent Systems    ████████████████░░  Expert
+RAG Pipelines          ███████████████░░░  Expert  
+LLM Integration        ████████████████░░  Expert
+Full-Stack Next.js     █████████████████░  Expert
+Supabase + RLS         ████████████████░░  Expert
+FastAPI (Python)       █████████████░░░░░  Advanced
+WhatsApp Cloud API     ████████████░░░░░░  Advanced
+```
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rohitkag07&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+</p>
+
+---
+
+## 🔗 Connect
+
+- 🌐 Portfolio: [rohit-portfolio-brown.vercel.app](https://rohit-portfolio-brown.vercel.app)
+- 🏭 Live Product: [kagbatteries.in](https://www.kagbatteries.in)
+- 📧 Email: kag07rohit@gmail.com
+- 💼 Open to: **AI Full-Stack**, **Solutions Engineer**, **Forward Deployed Engineer** roles
