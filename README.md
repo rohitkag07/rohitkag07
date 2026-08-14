@@ -1,80 +1,68 @@
 <h1 align="center">Hi, I'm Rohit Kag 👋</h1>
 
 <p align="center">
-  <strong>Founder-Builder @ Xero Seven &nbsp;|&nbsp; AI Full-Stack Developer &nbsp;|&nbsp; Solutions Engineer</strong>
+  <strong>AI Automation Developer · Full-Stack Product Builder · React/Next.js + Supabase + LLM/RAG Workflows</strong>
 </p>
 
 <p align="center">
-  I build production-grade SaaS products, AI automation systems, and multi-agent architectures for Indian businesses.
+  I build practical AI automation and full-stack products for Indian business workflows — WhatsApp lead conversion, CRM, ecommerce, compliance, operations dashboards, and local-first AI systems.
 </p>
 
 <p align="center">
   <a href="https://rohit-portfolio-brown.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=vercel" /></a>
-  <a href="https://www.kagbatteries.in"><img src="https://img.shields.io/badge/Live%20Product-KAG%20Batteries-blue?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/rohit-kag-7b3943b9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:kag07rohit@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
 </p>
 
 ---
 
-## 🚀 What I Build
+## What I build
 
-- **AI-powered SaaS platforms** — RAG pipelines, LLM integrations, multi-agent orchestration, local-first AI
-- **Full-stack web apps** — Next.js App Router, React, TypeScript, Supabase, Prisma, Express
-- **Business automation tools** — WhatsApp agents, compliance systems, CRM dashboards
-- **Domain-specific AI** — CA/CS compliance, Real Estate sales, Finance OS, Health records
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technologies |
-|---|---|
-| **Frontend** | `Next.js` `React` `TypeScript` `TailwindCSS` `Framer Motion` `Recharts` |
-| **Backend** | `Node.js` `Express` `FastAPI` `Python` `Prisma` `Zod` |
-| **Databases** | `PostgreSQL` `Supabase` `SQLite` `ChromaDB` |
-| **AI / Agents** | `Claude API` `OpenAI` `Ollama` `RAG` `LangChain` `LlamaIndex` |
-| **Auth & Infra** | `Supabase Auth` `Clerk` `RLS` `Trigger.dev` `Vercel` |
+- **AI automation workflows** — WhatsApp assistants, lead qualification, follow-ups, owner handoff, RAG concepts, local LLM architecture
+- **Full-stack product systems** — React, Next.js, TypeScript, Supabase/PostgreSQL, RLS, Prisma, Express, FastAPI
+- **Business dashboards and CRMs** — dealer CRM, studio operations, real estate sales, compliance workflows, ecommerce administration
+- **Founder/operator tooling** — products shaped by real customer workflows, not only demos
 
 ---
 
-## 📌 Featured Projects
+## Featured project evidence
 
-| Project | Description | Stack | Live |
+| Project | Evidence | Stack / Focus | Link |
 |---|---|---|---|
-| [KAG Batteries Dealer CRM](https://github.com/rohitkag07/kag-batteries-dealer-crm) | B2B dealer management system with role-based access, analytics, order tracking | Next.js, Supabase, RLS, Recharts | [Live](https://kag-batteries-dealer-crm.vercel.app) |
-| [KAG Batteries Website](https://github.com/rohitkag07/kag-batteries-website) | SEO-optimised B2B manufacturer website with 17 product pages | Next.js, TypeScript, TailwindCSS | [Live](https://www.kagbatteries.in) |
-| [X7 CA Platform](https://github.com/rohitkag07/x7-ca-platform) | On-premise AI automation platform for CA firms using RAG + local LLMs | FastAPI, React, Ollama, ChromaDB | — |
-| [WhatsAI Assistant](https://github.com/rohitkag07/whatsai-assistant) | WhatsApp-native AI assistant with multi-agent routing | Next.js, WhatsApp Cloud API | — |
-| [XFS Sovereign](https://github.com/rohitkag07/xfs-sovereign) | Agentic personal finance OS for Indian founders | Next.js, Anthropic SDK, SQLite | — |
-| [Xero Seven](https://github.com/rohitkag07/xero-seven) | Multi-agent business OS with orchestration layer | React, TypeScript, AI Agents | — |
+| **WhatsAI Assistant / XeroWA** | Multi-tenant WhatsApp receptionist and lead-conversion platform for Indian SMBs: approved replies, qualification, appointments, reminders, follow-ups, broadcasts, owner handoff, Meta webhook ingress, Supabase tables, Vercel serverless runtime. | Next.js, TypeScript, Supabase, WhatsApp Cloud API, Vercel | [Repo](https://github.com/rohitkag07/whatsai-assistant) · [Demo](https://landing-iota-lemon.vercel.app/) |
+| **Xero Seven** | AI agency website and protected operations dashboard with auth, lead/client/project/proposal surfaces, live AI demo, realtime hooks, and agent activity views. | React, Vite, TypeScript, Zustand, AI demo, Vercel | [Repo](https://github.com/rohitkag07/xero-seven) · [Live](https://xero-seven.vercel.app) |
+| **X7 CA Platform** | On-premise AI/RAG architecture for Indian CA firms using local Ollama models, ChromaDB vector search, FastAPI services, PostgreSQL tenant isolation, and React/Vite demo shell. | Python, FastAPI, React, PostgreSQL, ChromaDB, Ollama, Docker | [Repo](https://github.com/rohitkag07/x7-ca-platform) |
+| **KAG Batteries Dealer CRM** | Restricted B2B dealer CRM with Supabase Auth, RLS, role-based access, analytics views, order/payment tracking, product and territory data. | Next.js, TypeScript, Supabase, PostgreSQL, RLS, Recharts | [Repo](https://github.com/rohitkag07/kag-batteries-dealer-crm) · [Live](https://kag-batteries-dealer-crm.vercel.app) |
+| **X7 Photography OS** | Studio CRM and guest delivery platform covering bookings, calendars, editing workflows, galleries, albums, client/guest portals, camera upload, and QR/selfie-based photo matching. | Next.js, TypeScript, Supabase, Express, Zod, agent services | [Repo](https://github.com/rohitkag07/x7-photography) · [Live](https://x7-dashboard.vercel.app) |
+| **Portfolio** | Public recruiter/client portfolio for AI product engineering, autonomous agents, business automation, and production web apps. | Next.js, TypeScript, motion UI, responsive frontend | [Repo](https://github.com/rohitkag07/rohit-portfolio) · [Live](https://rohit-portfolio-brown.vercel.app) |
 
 ---
 
-## 🧠 AI & Architecture Capabilities
+## Tech stack
 
-```
-Multi-Agent Systems    ████████████████░░  Expert
-RAG Pipelines          ███████████████░░░  Expert  
-LLM Integration        ████████████████░░  Expert
-Full-Stack Next.js     █████████████████░  Expert
-Supabase + RLS         ████████████████░░  Expert
-FastAPI (Python)       █████████████░░░░░  Advanced
-WhatsApp Cloud API     ████████████░░░░░░  Advanced
-```
+| Area | Tools |
+|---|---|
+| Frontend | React, Next.js, Vite, TypeScript, Tailwind CSS, Zustand, Recharts |
+| Backend | Node.js, Express, FastAPI, Python, Prisma, Zod, REST APIs |
+| Data/Auth | Supabase, PostgreSQL, Row Level Security, SQLite, ChromaDB |
+| AI / Automation | LLM workflows, RAG architecture, Ollama, Claude/OpenAI SDK patterns, routing agents, tool gateways, SSE concepts |
+| Deployment | Vercel, Docker, Cloud Run-style services, GitHub |
 
 ---
 
-## 📊 GitHub Stats
+## Open to roles
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohitkag07&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-</p>
+I am open to remote or Indore-based full-time roles as:
+
+- AI Automation Developer
+- Full-Stack Product Engineer
+- Forward-Deployed AI Engineer
+- Product Engineer for CRM, operations, ecommerce, compliance, or applied AI products
 
 ---
 
-## 🔗 Connect
+## Connect
 
-- 🌐 Portfolio: [rohit-portfolio-brown.vercel.app](https://rohit-portfolio-brown.vercel.app)
-- 🏭 Live Product: [kagbatteries.in](https://www.kagbatteries.in)
-- 📧 Email: kag07rohit@gmail.com
-- 💼 Open to: **AI Full-Stack**, **Solutions Engineer**, **Forward Deployed Engineer** roles
+- Portfolio: https://rohit-portfolio-brown.vercel.app
+- LinkedIn: https://www.linkedin.com/in/rohit-kag-7b3943b9/
+- Email: kag07rohit@gmail.com
